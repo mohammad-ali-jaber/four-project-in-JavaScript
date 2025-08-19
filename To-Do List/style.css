@@ -1,0 +1,10 @@
+.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+body {
+  font-size: 1.3rem; 
+}
+
+
